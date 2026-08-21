@@ -1,26 +1,26 @@
 class Flagdash < Formula
   desc "FlagDash TUI — Interactive terminal UI for feature flag management"
   homepage "https://flagdash.io"
-  version "0.0.7"
+  version "0.0.8"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.7/flagdash-darwin-arm64.tar.gz"
-      sha256 "a934282f06c13cc07177020ebaf763d664dc11af6301ac847530328b1ba0b259"
+      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.8/flagdash-darwin-arm64.tar.gz"
+      sha256 "f82c7cf63427a858066fa8db952403643395ad5d13e147db5c7a1e492360430c"
     else
-      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.7/flagdash-darwin-amd64.tar.gz"
-      sha256 "2c9f3ef6d82c5cba98264a44f663038695efc500e907eaac54684f7c1735a8bc"
+      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.8/flagdash-darwin-amd64.tar.gz"
+      sha256 "b0c42ff902b84e057ed8991cef1a91d33cdca1431a97b9979ee1cef8889a88d9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.7/flagdash-linux-arm64.tar.gz"
-      sha256 "da8f54ae2e7c4311a2317307b5605bd00f14fb8d719605f70db63b0b037da36b"
+      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.8/flagdash-linux-arm64.tar.gz"
+      sha256 "d45dad8cd1b3fbb08e88296c0478c47bfdf2cc69be9682f19f945938f2e34dcb"
     else
-      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.7/flagdash-linux-amd64.tar.gz"
-      sha256 "516867cc6124247fa1756afba93ec0d4252962173fc323f5d589c50a2df712e1"
+      url "https://github.com/flagdash/flagdash-cli/releases/download/cli-v0.0.8/flagdash-linux-amd64.tar.gz"
+      sha256 "fc4db625cbe65f3d2ef9928cfba486e8a9503a82a90f81c13d55fe2556b63e87"
     end
   end
 
